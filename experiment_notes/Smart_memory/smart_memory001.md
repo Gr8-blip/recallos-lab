@@ -187,7 +187,7 @@ The next phase will investigate how to make memory extraction, verification, and
 
 ---
 
-**Experiment:** 03
+**Experiment:** 01
 **System:** SmartMemoryGatekeeper  
 **Version:** 1.0  
 **Next:** RecallOS — Experiment 02
