@@ -1,4 +1,4 @@
-# Experiment 03: Low-Cost Verified Memory Gatekeeper
+# Experiment 001: Low-Cost Verified Memory Gatekeeper
 
 **Version:** 1.0  
 **Project:** RecallOS  
